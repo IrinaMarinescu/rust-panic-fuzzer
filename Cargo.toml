@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "macro_crate",
+    "usage_crate",
+]
+resolver = "2"

@@ -1,0 +1,53 @@
+
+=== #[bounded(0, 100)] on struct `Percentage` ===
+ItemStruct {
+    attrs: [],
+    vis: Visibility::Inherited,
+    struct_token: Struct,
+    ident: Ident {
+        ident: "Percentage",
+        span: #0 bytes(53..63),
+    },
+    generics: Generics {
+        lt_token: None,
+        params: [],
+        gt_token: None,
+        where_clause: None,
+    },
+    fields: Fields::Named {
+        brace_token: Brace,
+        named: [
+            Field {
+                attrs: [],
+                vis: Visibility::Inherited,
+                mutability: FieldMutability::None,
+                ident: Some(
+                    Ident {
+                        ident: "value",
+                        span: #0 bytes(70..75),
+                    },
+                ),
+                colon_token: Some(
+                    Colon,
+                ),
+                ty: Type::Path {
+                    qself: None,
+                    path: Path {
+                        leading_colon: None,
+                        segments: [
+                            PathSegment {
+                                ident: Ident {
+                                    ident: "u8",
+                                    span: #0 bytes(77..79),
+                                },
+                                arguments: PathArguments::None,
+                            },
+                        ],
+                    },
+                },
+            },
+            Comma,
+        ],
+    },
+    semi_token: None,
+}
